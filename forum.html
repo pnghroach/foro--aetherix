@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Foro Aetherix</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Orbitron:wght@500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="forum.css" />
+</head>
+<body>
+  <div class="starfield"></div>
+  <div class="aetherix-shell">
+    <header class="topbar">
+      <div class="brand">
+        <div class="logo-glow"></div>
+        <div>
+          <p class="eyebrow">Hotel Aetherix</p>
+          <h1>Foro Galáctico</h1>
+        </div>
+      </div>
+      <nav>
+        <a href="forum.html">Foro</a>
+        <a href="misiones.html">Misiones</a>
+        <a href="hotel.html">Hotel</a>
+        <a href="comunidad.html">Comunidad</a>
+        <a href="soporte.html">Soporte</a>
+        <a href="arte.html">Arte</a>
+        <a href="admin.html">Admin</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero hero-foro">
+        <div class="hero-copy">
+          <p class="intro">Foro profesional espacial</p>
+          <h2>Diseña, reporta y debate en el universo Aetherix</h2>
+          <p class="hero-text">Un foro único con estructura clara, hilos activos y creación de temas mejorada para equipos, bugs y comunidad.</p>
+          <div class="hero-buttons">
+            <a href="new-thread.html" class="btn btn-primary">Crear nuevo tema</a>
+            <a href="new-thread.html?bug=1" class="btn btn-secondary">Reportar bug</a>
+          </div>
+        </div>
+        <div class="hero-panel">
+          <div class="card status-card neon-card">
+            <span>Foro</span>
+            <strong>88 temas activos</strong>
+          </div>
+          <div class="card mini-card neon-card">
+            <span>Respuestas</span>
+            <strong>321 comentarios</strong>
+          </div>
+          <div class="card mini-card neon-card">
+            <span>Soporte</span>
+            <strong>42 reportes</strong>
+          </div>
+        </div>
+      </section>
+
+      <section class="featured-section">
+        <div class="featured-card neon-card">
+          <div class="thread-header">
+            <div>
+              <p class="eyebrow">Destacados</p>
+              <h2>Temas recomendados por administración</h2>
+            </div>
+            <div class="pill">Visión general</div>
+          </div>
+          <div id="featured-list" class="featured-list-items"></div>
+        </div>
+      </section>
+
+      <section class="section-categories">
+        <div class="section-grid">
+          <a href="misiones.html" class="category-card neon-card">
+            <span>Misiones</span>
+            <strong>Expediciones y rutas</strong>
+          </a>
+          <a href="hotel.html" class="category-card neon-card">
+            <span>Hotel</span>
+            <strong>Instalaciones y experiencias</strong>
+          </a>
+          <a href="comunidad.html" class="category-card neon-card">
+            <span>Comunidad</span>
+            <strong>Roles y eventos sociales</strong>
+          </a>
+          <a href="soporte.html" class="category-card neon-card">
+            <span>Soporte</span>
+            <strong>Bug reports y ayuda</strong>
+          </a>
+          <a href="arte.html" class="category-card neon-card">
+            <span>Arte</span>
+            <strong>Fanart y recursos</strong>
+          </a>
+        </div>
+      </section>
+
+      <section class="forum" id="foro">
+        <div class="forum-grid">
+          <aside class="forum-sidebar neon-card">
+            <div class="sidebar-section">
+              <h3>Filtrar por categoría</h3>
+              <div class="category-filter">
+                <button class="filter-btn active" data-category="all">Todo</button>
+                <button class="filter-btn" data-category="Misiones">Misiones</button>
+                <button class="filter-btn" data-category="Hotel">Hotel</button>
+                <button class="filter-btn" data-category="Comunidad">Comunidad</button>
+                <button class="filter-btn" data-category="Soporte">Soporte</button>
+                <button class="filter-btn" data-category="Arte">Arte</button>
+              </div>
+            </div>
+            <div class="sidebar-section spotlight">
+              <h3>Consejo</h3>
+              <p>Usa títulos claros y agrega detalles en el primer mensaje. El foro está diseñado para discusiones estructuradas y resolución rápida.</p>
+            </div>
+          </aside>
+
+          <div class="forum-body">
+            <div class="thread-list neon-card">
+              <div class="thread-header">
+                <div>
+                  <p class="eyebrow">Hilos</p>
+                  <h2>Últimos temas</h2>
+                </div>
+                <div class="pill">Actualizado ahora</div>
+              </div>
+              <div id="thread-list" class="thread-list-items"></div>
+            </div>
+
+            <div id="thread-detail" class="thread-detail neon-card hidden"></div>
+
+            <div id="new-thread-panel" class="new-thread-panel neon-card hidden">
+              <div class="panel-head">
+                <div>
+                  <span class="panel-tag">Nuevo tema</span>
+                  <h3>Publica tu hilo en el foro</h3>
+                  <p class="panel-text">Escribe un título descriptivo y agrega contexto para obtener respuestas rápidas.</p>
+                </div>
+              </div>
+              <form id="new-thread-form" class="new-thread-form">
+                <div class="form-grid">
+                  <label>
+                    Título del tema
+                    <input name="title" placeholder="Ej: Bug pantalla de reservación" required />
+                  </label>
+                  <label>
+                    Categoría
+                    <select name="category">
+                      <option value="Misiones">Misiones</option>
+                      <option value="Hotel">Hotel</option>
+                      <option value="Comunidad">Comunidad</option>
+                      <option value="Soporte">Soporte</option>
+                      <option value="Arte">Arte</option>
+                    </select>
+                  </label>
+                </div>
+                <label class="full-width">
+                  Mensaje inicial
+                  <textarea name="message" rows="5" placeholder="Describe tu tema o bug con detalle" required></textarea>
+                </label>
+                <div class="form-actions">
+                  <button type="submit" class="btn btn-primary">Publicar tema</button>
+                  <button type="button" id="cancel-thread" class="btn btn-secondary">Cancelar</button>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer neon-card">
+      <div>
+        <p>Hotel Aetherix &copy; 2026</p>
+        <p>Foro con estilo profesional y experiencia espacial inmersiva.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#">Privacidad</a>
+        <a href="#">Términos</a>
+        <a href="#">Ayuda</a>
+      </div>
+    </footer>
+  </div>
+  <script src="forum.js"></script>
+</body>
+</html>

@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hotel | Foro Aetherix</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Orbitron:wght@500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="forum.css" />
+</head>
+<body data-page="category" data-category="Hotel">
+  <div class="starfield"></div>
+  <div class="aetherix-shell">
+    <header class="topbar">
+      <div class="brand">
+        <div class="logo-glow"></div>
+        <div>
+          <p class="eyebrow">Hotel Aetherix</p>
+          <h1>Foro Galáctico</h1>
+        </div>
+      </div>
+      <nav>
+        <a href="forum.html">Foro</a>
+        <a href="misiones.html">Misiones</a>
+        <a href="comunidad.html">Comunidad</a>
+        <a href="soporte.html">Soporte</a>
+        <a href="arte.html">Arte</a>
+        <a href="admin.html">Admin</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero hero-foro">
+        <div class="hero-copy">
+          <p class="intro">Categoría: Hotel</p>
+          <h2>Discusión sobre alojamientos, servicios y experiencias del hotel espacial</h2>
+          <p class="hero-text">Comparte ideas sobre suites, lounges, instalaciones y todo lo que hace único a Hotel Aetherix.</p>
+          <div class="hero-buttons">
+            <a href="new-thread.html?category=Hotel" class="btn btn-primary">Nuevo tema</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="featured-section">
+        <div class="featured-card neon-card">
+          <div class="thread-header">
+            <div>
+              <p class="eyebrow">Destacado</p>
+              <h2>Hotel recomendado</h2>
+            </div>
+            <div class="pill">Top nivel</div>
+          </div>
+          <div id="featured-list" class="featured-list-items"></div>
+        </div>
+      </section>
+
+      <section class="forum-list">
+        <div class="thread-list neon-card">
+          <div class="thread-header">
+            <div>
+              <p class="eyebrow">Temas</p>
+              <h2>Hotel & Servicios</h2>
+            </div>
+            <div class="pill">En vivo</div>
+          </div>
+          <div id="thread-list" class="thread-list-items"></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer neon-card">
+      <div>
+        <p>Hotel Aetherix &copy; 2026</p>
+      </div>
+    </footer>
+  </div>
+  <script src="forum.js"></script>
+</body>
+</html>

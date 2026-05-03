@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admin | Foro Aetherix</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Orbitron:wght@500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="forum.css" />
+</head>
+<body data-page="admin">
+  <div class="starfield"></div>
+  <div class="aetherix-shell">
+    <header class="topbar">
+      <div class="brand">
+        <div class="logo-glow"></div>
+        <div>
+          <p class="eyebrow">Hotel Aetherix</p>
+          <h1>Panel Admin</h1>
+        </div>
+      </div>
+      <nav>
+        <a href="forum.html">Foro</a>
+        <a href="misiones.html">Misiones</a>
+        <a href="hotel.html">Hotel</a>
+        <a href="comunidad.html">Comunidad</a>
+        <a href="soporte.html">Soporte</a>
+        <a href="arte.html">Arte</a>
+        <a href="admin.html">Admin</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero hero-foro">
+        <div class="hero-copy">
+          <p class="intro">Administración de destacados</p>
+          <h2>Define qué temas aparecen en la portada de cada sección</h2>
+          <p class="hero-text">Selecciona los temas más importantes, agrega notas de editor y controla los destacados visibles para toda la comunidad.</p>
+        </div>
+      </section>
+
+      <section class="forum-list">
+        <div class="admin-panel neon-card">
+          <div class="panel-head">
+            <div>
+              <span class="panel-tag">Administración</span>
+              <h3>Editor de temas destacados</h3>
+              <p class="panel-text">Elige un tema activo por categoría y guarda la configuración para que aparezca en la sección correspondiente.</p>
+            </div>
+          </div>
+          <form id="featured-admin-form" class="admin-form">
+            <div class="form-grid">
+              <label>
+                Categoría
+                <select name="category"></select>
+              </label>
+              <label>
+                Tema destacado
+                <select name="threadId"></select>
+              </label>
+            </div>
+            <label class="full-width">
+              Nota del destacado
+              <input name="note" placeholder="Ej: Recomendado por administración" />
+            </label>
+            <div class="form-actions">
+              <button type="submit" class="btn btn-primary">Guardar destacado</button>
+              <button type="button" id="clear-featured" class="btn btn-secondary">Limpiar selección</button>
+            </div>
+          </form>
+        </div>
+
+        <div class="neon-card featured-card admin-status">
+          <div class="thread-header">
+            <div>
+              <p class="eyebrow">Actual</p>
+              <h2>Destacados por categoría</h2>
+            </div>
+          </div>
+          <div id="admin-featured-list" class="featured-list-items"></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer neon-card">
+      <div>
+        <p>Hotel Aetherix &copy; 2026</p>
+        <p>Panel de administración para configurar los temas más relevantes.</p>
+      </div>
+    </footer>
+  </div>
+  <script src="forum.js"></script>
+</body>
+</html>

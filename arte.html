@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Arte | Foro Aetherix</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Orbitron:wght@500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="forum.css" />
+</head>
+<body data-page="category" data-category="Arte">
+  <div class="starfield"></div>
+  <div class="aetherix-shell">
+    <header class="topbar">
+      <div class="brand">
+        <div class="logo-glow"></div>
+        <div>
+          <p class="eyebrow">Hotel Aetherix</p>
+          <h1>Foro Galáctico</h1>
+        </div>
+      </div>
+      <nav>
+        <a href="forum.html">Foro</a>
+        <a href="misiones.html">Misiones</a>
+        <a href="hotel.html">Hotel</a>
+        <a href="comunidad.html">Comunidad</a>
+        <a href="soporte.html">Soporte</a>
+        <a href="admin.html">Admin</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero hero-foro">
+        <div class="hero-copy">
+          <p class="intro">Categoría: Arte</p>
+          <h2>Galería y recursos creativos hechos por la comunidad</h2>
+          <p class="hero-text">Explora hilos de ilustración, fanart, lore visual y propuestas artísticas dentro de Aetherix.</p>
+          <div class="hero-buttons">
+            <a href="new-thread.html?category=Arte" class="btn btn-primary">Nuevo tema</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="featured-section">
+        <div class="featured-card neon-card">
+          <div class="thread-header">
+            <div>
+              <p class="eyebrow">Destacado</p>
+              <h2>Arte espacial destacado</h2>
+            </div>
+            <div class="pill">Inspiración</div>
+          </div>
+          <div id="featured-list" class="featured-list-items"></div>
+        </div>
+      </section>
+
+      <section class="forum-list">
+        <div class="thread-list neon-card">
+          <div class="thread-header">
+            <div>
+              <p class="eyebrow">Temas</p>
+              <h2>Arte y creatividad</h2>
+            </div>
+            <div class="pill">En vivo</div>
+          </div>
+          <div id="thread-list" class="thread-list-items"></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer neon-card">
+      <div>
+        <p>Hotel Aetherix &copy; 2026</p>
+      </div>
+    </footer>
+  </div>
+  <script src="forum.js"></script>
+</body>
+</html>

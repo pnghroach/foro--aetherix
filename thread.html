@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hilo | Foro Aetherix</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Orbitron:wght@500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="forum.css" />
+</head>
+<body data-page="thread">
+  <div class="starfield"></div>
+  <div class="aetherix-shell">
+    <header class="topbar">
+      <div class="brand">
+        <div class="logo-glow"></div>
+        <div>
+          <p class="eyebrow">Hotel Aetherix</p>
+          <h1>Foro Galáctico</h1>
+        </div>
+      </div>
+      <nav>
+        <a href="forum.html">Foro</a>
+        <a href="misiones.html">Misiones</a>
+        <a href="hotel.html">Hotel</a>
+        <a href="comunidad.html">Comunidad</a>
+        <a href="soporte.html">Soporte</a>
+        <a href="arte.html">Arte</a>
+        <a href="admin.html">Admin</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero hero-foro">
+        <div class="hero-copy">
+          <p class="intro">Hilo en curso</p>
+          <h2 id="hero-thread-title">Cargando tema...</h2>
+          <p class="hero-text" id="hero-thread-meta">Espera mientras cargamos el contenido del hilo.</p>
+        </div>
+      </section>
+
+      <section class="forum-list">
+        <div class="thread-detail neon-card" id="thread-detail">
+          <div class="thread-top">
+            <span class="thread-category" id="thread-category"></span>
+            <h2 class="thread-title" id="thread-title-card"></h2>
+            <p class="thread-meta" id="thread-meta-card"></p>
+          </div>
+          <div id="posts-container" class="posts-container"></div>
+          <form id="comment-form" class="comment-form neon-card">
+            <label>Agrega una respuesta</label>
+            <textarea id="comment-text" rows="5" placeholder="Escribe tu comentario aquí..."></textarea>
+            <button type="submit" class="btn btn-primary">Publicar respuesta</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer neon-card">
+      <div>
+        <p>Hotel Aetherix &copy; 2026</p>
+        <p>Foro público con hilos dinámicos y respuestas en tiempo real.</p>
+      </div>
+    </footer>
+  </div>
+  <script src="forum.js"></script>
+</body>
+</html>

@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Comunidad | Foro Aetherix</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Orbitron:wght@500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="forum.css" />
+</head>
+<body data-page="category" data-category="Comunidad">
+  <div class="starfield"></div>
+  <div class="aetherix-shell">
+    <header class="topbar">
+      <div class="brand">
+        <div class="logo-glow"></div>
+        <div>
+          <p class="eyebrow">Hotel Aetherix</p>
+          <h1>Foro Galáctico</h1>
+        </div>
+      </div>
+      <nav>
+        <a href="forum.html">Foro</a>
+        <a href="misiones.html">Misiones</a>
+        <a href="hotel.html">Hotel</a>
+        <a href="soporte.html">Soporte</a>
+        <a href="arte.html">Arte</a>
+        <a href="admin.html">Admin</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero hero-foro">
+        <div class="hero-copy">
+          <p class="intro">Categoría: Comunidad</p>
+          <h2>Foro público para discusión social, alianzas y roles</h2>
+          <p class="hero-text">Únete a los hilos creados por la comunidad y comparte ideas sobre trabajo en equipo, actividades y eventos.</p>
+          <div class="hero-buttons">
+            <a href="new-thread.html?category=Comunidad" class="btn btn-primary">Nuevo tema</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="featured-section">
+        <div class="featured-card neon-card">
+          <div class="thread-header">
+            <div>
+              <p class="eyebrow">Destacado</p>
+              <h2>Comunidad en foco</h2>
+            </div>
+            <div class="pill">Lo mejor</div>
+          </div>
+          <div id="featured-list" class="featured-list-items"></div>
+        </div>
+      </section>
+
+      <section class="forum-list">
+        <div class="thread-list neon-card">
+          <div class="thread-header">
+            <div>
+              <p class="eyebrow">Temas</p>
+              <h2>Comunidad activa</h2>
+            </div>
+            <div class="pill">En vivo</div>
+          </div>
+          <div id="thread-list" class="thread-list-items"></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer neon-card">
+      <div>
+        <p>Hotel Aetherix &copy; 2026</p>
+      </div>
+    </footer>
+  </div>
+  <script src="forum.js"></script>
+</body>
+</html>

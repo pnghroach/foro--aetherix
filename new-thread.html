@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Crear nuevo tema | Foro Aetherix</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Orbitron:wght@500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="forum.css" />
+</head>
+<body data-page="new-thread">
+  <div class="starfield"></div>
+  <div class="aetherix-shell">
+    <header class="topbar">
+      <div class="brand">
+        <div class="logo-glow"></div>
+        <div>
+          <p class="eyebrow">Hotel Aetherix</p>
+          <h1>Foro Galáctico</h1>
+        </div>
+      </div>
+      <nav>
+        <a href="forum.html">Foro</a>
+        <a href="misiones.html">Misiones</a>
+        <a href="hotel.html">Hotel</a>
+        <a href="comunidad.html">Comunidad</a>
+        <a href="soporte.html">Soporte</a>
+        <a href="arte.html">Arte</a>
+        <a href="admin.html">Admin</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero hero-foro">
+        <div class="hero-copy">
+          <p class="intro">Escribe tu nuevo tema</p>
+          <h2>Comparte ideas, informes y colaboraciones con la comunidad</h2>
+          <p class="hero-text">Elige una categoría, escribe un título claro y publica tu primer mensaje para iniciar la conversación.</p>
+        </div>
+      </section>
+
+      <section class="forum-list">
+        <div class="new-thread-panel neon-card">
+          <form id="new-thread-form" class="new-thread-form">
+            <div class="form-grid">
+              <label>
+                Título del tema
+                <input name="title" placeholder="Ej: Problema con la teletransportación" required />
+              </label>
+              <label>
+                Categoría
+                <select name="category" id="category-select">
+                  <option value="Misiones">Misiones</option>
+                  <option value="Hotel">Hotel</option>
+                  <option value="Comunidad">Comunidad</option>
+                  <option value="Soporte">Soporte</option>
+                  <option value="Arte">Arte</option>
+                </select>
+              </label>
+            </div>
+            <label class="full-width">
+              Mensaje inicial
+              <textarea name="message" rows="6" placeholder="Describe tu consulta, idea o reporte con detalle" required></textarea>
+            </label>
+            <div class="form-actions">
+              <button type="submit" class="btn btn-primary">Publicar tema</button>
+              <a href="forum.html" class="btn btn-secondary">Volver al foro</a>
+            </div>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer neon-card">
+      <div>
+        <p>Hotel Aetherix &copy; 2026</p>
+        <p>Crea temas en cualquier categoría para que la comunidad responda.</p>
+      </div>
+    </footer>
+  </div>
+  <script src="forum.js"></script>
+</body>
+</html>
